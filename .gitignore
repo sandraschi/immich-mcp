@@ -167,3 +167,6 @@ reports/
 # MCPB pack staging (legacy layout - pack from repo root now)
 mcpb/
 *.mcpb
+
+# editor and agent backup files
+*.bak_*
